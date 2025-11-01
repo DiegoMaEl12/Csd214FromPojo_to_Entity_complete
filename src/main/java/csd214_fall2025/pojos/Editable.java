@@ -18,6 +18,9 @@ import java.util.Scanner;
  */
 
 
+/**
+ * DTO for {@link csd214_fall2025.entites.EditableEntity}
+ */
 public abstract class Editable implements Serializable, SaleableItem {
 //    private Long id;
 
